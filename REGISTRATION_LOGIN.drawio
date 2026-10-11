@@ -1,0 +1,759 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="nnLUziS81wtYm99fHrIH">
+    <mxGraphModel dx="788" dy="351" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;VERIFY LOGIN&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="170" x="510" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;FORGOT PASSWORD&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="170" x="510" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;CHANGE PASSWORD&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="170" x="510" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;REGISTISTRATION&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="170" x="510" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="VISITOR" vertex="1">
+          <mxGeometry height="150" width="120" x="60" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="COACH" vertex="1">
+          <mxGeometry height="205" width="120" x="60" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PLAYER" vertex="1">
+          <mxGeometry height="205" width="120" x="60" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="200" />
+            </Array>
+            <mxPoint x="1120" y="200" as="sourcePoint" />
+            <mxPoint x="960" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-11" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="260" />
+            </Array>
+            <mxPoint x="1120" y="260" as="sourcePoint" />
+            <mxPoint x="960" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-12" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="560" />
+            </Array>
+            <mxPoint x="1120" y="560" as="sourcePoint" />
+            <mxPoint x="960" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n8-FQvSucYL-rSAbTC_H-13" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="620" />
+            </Array>
+            <mxPoint x="1120" y="620" as="sourcePoint" />
+            <mxPoint x="960" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PLAYER&lt;div&gt;TABLE&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1010" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="COACH TABLE" vertex="1">
+          <mxGeometry height="30" width="60" x="1010" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-3" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-5" style="endArrow=none;html=1;rounded=0;entryX=0.947;entryY=0.296;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.04;exitY=0.293;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="570" y="120" as="sourcePoint" />
+            <mxPoint x="620" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-4" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.947;entryY=0.296;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.04;exitY=0.293;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="518" y="280" as="sourcePoint" />
+            <mxPoint x="672" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.947;entryY=0.296;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.04;exitY=0.293;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="518" y="480" as="sourcePoint" />
+            <mxPoint x="672" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.947;entryY=0.296;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.04;exitY=0.293;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="518" y="680" as="sourcePoint" />
+            <mxPoint x="672" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.4" vertex="1">
+          <mxGeometry height="30" width="60" x="565" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.3" vertex="1">
+          <mxGeometry height="30" width="60" x="565" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.2" vertex="1">
+          <mxGeometry height="30" width="60" x="565" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="XsfZl-L-je5nKPlo9ck3-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.1" vertex="1">
+          <mxGeometry height="30" width="60" x="570" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.003;entryY=0.412;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="100.04" as="sourcePoint" />
+            <mxPoint x="490" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-3" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="NEW REGISTRATION DETAILS" vertex="1">
+          <mxGeometry relative="1" x="-0.51" as="geometry">
+            <mxPoint x="19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-2" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-5" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.529;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="220" as="sourcePoint" />
+            <mxPoint x="190" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-4" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="REGISTRATION ACKNOWLEDGEMENT" vertex="1">
+          <mxGeometry relative="1" x="0.3655" y="1" as="geometry">
+            <mxPoint x="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.063;entryY=0.242;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="270.5" as="sourcePoint" />
+            <mxPoint x="520.2" y="269.44" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-7" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGIN CREDENTIALS" vertex="1">
+          <mxGeometry relative="1" x="-0.4289" y="-1" as="geometry">
+            <mxPoint x="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-6" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-2" style="endArrow=classic;html=1;rounded=0;exitX=0.022;exitY=0.348;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="380" as="sourcePoint" />
+            <mxPoint x="190" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-8" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGIN ACKNOWLEDGEMENT" vertex="1">
+          <mxGeometry relative="1" x="0.4291" y="1" as="geometry">
+            <mxPoint x="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.063;entryY=0.232;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="310" />
+              <mxPoint x="460" y="470" />
+            </Array>
+            <mxPoint x="190" y="310" as="sourcePoint" />
+            <mxPoint x="340" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-10" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-4" style="endArrow=classic;html=1;rounded=0;exitX=0.03;exitY=0.293;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="480" />
+              <mxPoint x="450" y="330" />
+            </Array>
+            <mxPoint x="420" y="490" as="sourcePoint" />
+            <mxPoint x="190" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-14" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="OLD PASSWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="0.6054" as="geometry">
+            <mxPoint y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-15" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="OLD PASSWORD ACKNOWLEDGEMENT" vertex="1">
+          <mxGeometry relative="1" x="0.6082" as="geometry">
+            <mxPoint x="37" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-11" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.016;entryY=0.356;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="350" />
+              <mxPoint x="440" y="490" />
+            </Array>
+            <mxPoint x="190" y="350" as="sourcePoint" />
+            <mxPoint x="390" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-17" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="ENTER NEW PASSWORD" vertex="1">
+          <mxGeometry relative="1" x="-0.6231" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.156;entryY=0.118;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="390" />
+              <mxPoint x="420" y="650" />
+            </Array>
+            <mxPoint x="190" y="390" as="sourcePoint" />
+            <mxPoint x="390" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-19" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="REGISTERED EMAIL ADDRESS" vertex="1">
+          <mxGeometry relative="1" x="-0.547" y="-2" as="geometry">
+            <mxPoint x="-39" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="430" />
+              <mxPoint x="400" y="670" />
+            </Array>
+            <mxPoint x="190" y="430" as="sourcePoint" />
+            <mxPoint x="520" y="670.63" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-23" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="CONFIRM NEW PASSWORD" vertex="1">
+          <mxGeometry relative="1" x="-0.6564" y="-1" as="geometry">
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="500" />
+              <mxPoint x="430" y="370" />
+            </Array>
+            <mxPoint x="508.47" y="500" as="sourcePoint" />
+            <mxPoint x="190" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-18" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="NEW PASSWORD ACKNOWLEDGEMENT" vertex="1">
+          <mxGeometry relative="1" x="0.4922" as="geometry">
+            <mxPoint x="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-20" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-3" style="endArrow=classic;html=1;rounded=0;exitX=0.12;exitY=0.183;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="660" />
+              <mxPoint x="410" y="410" />
+            </Array>
+            <mxPoint x="340" y="480" as="sourcePoint" />
+            <mxPoint x="190" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-22" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="EMAIL NOTIFICATION" vertex="1">
+          <mxGeometry relative="1" x="0.6555" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="680" />
+              <mxPoint x="390" y="450" />
+            </Array>
+            <mxPoint x="520" y="680" as="sourcePoint" />
+            <mxPoint x="190" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-24" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="NEW PASSWORD&amp;nbsp;&lt;div&gt;ACKNOWLEDGEMENT&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.6577" y="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-25" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.471;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="520" />
+              <mxPoint x="470" y="310.07" />
+            </Array>
+            <mxPoint x="190" y="520" as="sourcePoint" />
+            <mxPoint x="300" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-35" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGIN CREDENTIALS" vertex="1">
+          <mxGeometry relative="1" x="-0.7579" y="1" as="geometry">
+            <mxPoint x="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-26" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-2" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.526;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="320" />
+              <mxPoint x="480" y="540" />
+            </Array>
+            <mxPoint x="300" y="540" as="sourcePoint" />
+            <mxPoint x="190" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-36" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGIN ACKNOWLEDGEMENT" vertex="1">
+          <mxGeometry relative="1" x="0.6064" as="geometry">
+            <mxPoint x="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-27" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.003;entryY=0.469;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="560" />
+              <mxPoint x="490" y="510" />
+            </Array>
+            <mxPoint x="190" y="560" as="sourcePoint" />
+            <mxPoint x="300" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-38" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="OLD PASSWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="-0.4963" y="-1" as="geometry">
+            <mxPoint x="-3" y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-28" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-4" style="endArrow=classic;html=1;rounded=0;exitX=-0.011;exitY=0.533;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="520" />
+              <mxPoint x="500" y="580" />
+            </Array>
+            <mxPoint x="300" y="580" as="sourcePoint" />
+            <mxPoint x="190" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-39" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="OLD PASSWORD&amp;nbsp;&lt;div&gt;ACKNOWLEDGEMENT&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.419" y="-1" as="geometry">
+            <mxPoint x="-30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.066;entryY=0.765;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="600" />
+              <mxPoint x="510" y="560" />
+            </Array>
+            <mxPoint x="190" y="600" as="sourcePoint" />
+            <mxPoint x="300" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-40" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="ENTER NEW PASSWORD" vertex="1">
+          <mxGeometry relative="1" x="-0.4894" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-30" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-4" style="endArrow=classic;html=1;rounded=0;exitX=0.116;exitY=0.823;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="570" />
+              <mxPoint x="520" y="620" />
+            </Array>
+            <mxPoint x="300" y="620" as="sourcePoint" />
+            <mxPoint x="190" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-41" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="NEW PASSWORD&amp;nbsp;&lt;div&gt;ACKNOWLEDGEMENT&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.5137" as="geometry">
+            <mxPoint x="-3" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.004;entryY=0.355;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="640" />
+              <mxPoint x="380" y="690" />
+            </Array>
+            <mxPoint x="190" y="640" as="sourcePoint" />
+            <mxPoint x="310" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-42" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="REGISTERED EMAIL ADDRESS" vertex="1">
+          <mxGeometry relative="1" x="-0.524" as="geometry">
+            <mxPoint x="4" y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-32" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-3" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.412;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="700" />
+              <mxPoint x="370" y="660" />
+            </Array>
+            <mxPoint x="310" y="660" as="sourcePoint" />
+            <mxPoint x="190" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-43" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="EMAIL NOTIFICATION" vertex="1">
+          <mxGeometry relative="1" x="0.3966" as="geometry">
+            <mxPoint x="-38" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.471;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="680" />
+              <mxPoint x="360" y="710" />
+            </Array>
+            <mxPoint x="190" y="680" as="sourcePoint" />
+            <mxPoint x="310" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-44" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="CONFIRM NEW PASSWORD" vertex="1">
+          <mxGeometry relative="1" x="-0.593" as="geometry">
+            <mxPoint x="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-34" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-3" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.529;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="720" />
+              <mxPoint x="350" y="700" />
+            </Array>
+            <mxPoint x="310" y="700" as="sourcePoint" />
+            <mxPoint x="190" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-45" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="NEW PASSWORD&lt;div&gt;ACKNOWLEDGEMENT&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.4633" as="geometry">
+            <mxPoint x="-11" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-46" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-5" style="endArrow=classic;html=1;rounded=0;exitX=0.749;exitY=0.055;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="40" />
+            </Array>
+            <mxPoint x="550" y="230" as="sourcePoint" />
+            <mxPoint x="1100" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-74" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="NEW REGISTRATION DETAILS" vertex="1">
+          <mxGeometry relative="1" x="-0.3587" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-47" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.88;entryY=0.169;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1090" y="60" />
+            </Array>
+            <mxPoint x="1090" y="200" as="sourcePoint" />
+            <mxPoint x="830" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-75" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="REGISTRATION DETAILS" vertex="1">
+          <mxGeometry relative="1" x="0.3862" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-48" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-2" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="254.9" />
+              <mxPoint x="700" y="80" />
+              <mxPoint x="1080" y="80" />
+            </Array>
+            <mxPoint x="650" y="350" as="sourcePoint" />
+            <mxPoint x="1080" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-76" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGIN CREDENTIALS" vertex="1">
+          <mxGeometry relative="1" x="0.0004" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-49" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.941;entryY=0.235;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="100" />
+              <mxPoint x="710" y="100" />
+              <mxPoint x="710" y="270" />
+            </Array>
+            <mxPoint x="1070" y="200" as="sourcePoint" />
+            <mxPoint x="790" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-77" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGIN DETAILS" vertex="1">
+          <mxGeometry relative="1" x="-0.0212" y="-1" as="geometry">
+            <mxPoint x="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-52" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-4" style="endArrow=classic;html=1;rounded=0;exitX=0.93;exitY=0.237;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="470" />
+              <mxPoint x="720" y="120" />
+              <mxPoint x="1060" y="120" />
+            </Array>
+            <mxPoint x="760" y="400" as="sourcePoint" />
+            <mxPoint x="1060" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-80" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-52" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="ENTER NEW PASSWORD" vertex="1">
+          <mxGeometry relative="1" x="0.2665" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-53" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-4" style="endArrow=none;html=1;rounded=0;exitX=0.967;exitY=0.288;exitDx=0;exitDy=0;exitPerimeter=0;startArrow=classic;startFill=1;endFill=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="478.96" />
+              <mxPoint x="730" y="140" />
+              <mxPoint x="1050" y="140" />
+            </Array>
+            <mxPoint x="760" y="450" as="sourcePoint" />
+            <mxPoint x="1050" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-81" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="PASSWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="0.3015" y="-1" as="geometry">
+            <mxPoint x="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-54" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-4" style="endArrow=classic;html=1;rounded=0;exitX=0.989;exitY=0.377;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="494.09" />
+              <mxPoint x="740" y="160" />
+              <mxPoint x="1040" y="160" />
+            </Array>
+            <mxPoint x="920" y="400" as="sourcePoint" />
+            <mxPoint x="1040" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-82" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="OLD PASSWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="0.4779" as="geometry">
+            <mxPoint x="-42" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-59" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="180" />
+              <mxPoint x="750" y="180" />
+              <mxPoint x="750" y="505" />
+            </Array>
+            <mxPoint x="1030" y="200" as="sourcePoint" />
+            <mxPoint x="680.0000000000002" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-83" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-59" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="PASSWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="-0.4411" y="1" as="geometry">
+            <mxPoint x="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-60" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-3" style="endArrow=classic;html=1;rounded=0;exitX=0.892;exitY=0.172;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="659.24" />
+              <mxPoint x="760" y="280" />
+              <mxPoint x="1030" y="280" />
+            </Array>
+            <mxPoint x="810" y="570" as="sourcePoint" />
+            <mxPoint x="1030" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-84" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="REGISTERED EMAIL ADDRESS" vertex="1">
+          <mxGeometry relative="1" x="0.6643" y="1" as="geometry">
+            <mxPoint x="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-61" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-3" style="endArrow=none;html=1;rounded=0;exitX=0.939;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;startArrow=classic;startFill=1;endFill=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="672.5" />
+              <mxPoint x="770" y="300" />
+              <mxPoint x="1040" y="300" />
+            </Array>
+            <mxPoint x="750" y="570" as="sourcePoint" />
+            <mxPoint x="1040" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-85" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-61" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="EMAIL DETAILS" vertex="1">
+          <mxGeometry relative="1" x="0.5669" as="geometry">
+            <mxPoint x="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-62" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-3" style="endArrow=classic;html=1;rounded=0;exitX=0.994;exitY=0.344;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="688.48" />
+              <mxPoint x="780" y="320" />
+              <mxPoint x="1050" y="320" />
+            </Array>
+            <mxPoint x="750" y="600" as="sourcePoint" />
+            <mxPoint x="1050" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-86" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="CONFIRM NEW PASSWORD" vertex="1">
+          <mxGeometry relative="1" x="0.4799" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-63" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1.01;entryY=0.411;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="340" />
+              <mxPoint x="790" y="340" />
+              <mxPoint x="790" y="699.87" />
+            </Array>
+            <mxPoint x="1060" y="260" as="sourcePoint" />
+            <mxPoint x="800" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-87" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="PASSWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="-0.4116" as="geometry">
+            <mxPoint x="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-64" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-2" style="endArrow=classic;html=1;rounded=0;exitX=0.875;exitY=0.841;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1090" y="370" />
+            </Array>
+            <mxPoint x="830" y="400" as="sourcePoint" />
+            <mxPoint x="1090" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-78" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-64" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGIN CREDENTIALS" vertex="1">
+          <mxGeometry relative="1" x="-0.2942" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-65" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.763;entryY=0.946;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="390" />
+            </Array>
+            <mxPoint x="1080" y="560" as="sourcePoint" />
+            <mxPoint x="880" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-79" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-65" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="LOGIN DETAILS" vertex="1">
+          <mxGeometry relative="1" x="0.2511" as="geometry">
+            <mxPoint x="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-66" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-4" style="endArrow=classic;html=1;rounded=0;exitX=1.003;exitY=0.529;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="520" />
+              <mxPoint x="800" y="480" />
+              <mxPoint x="1070" y="480" />
+            </Array>
+            <mxPoint x="830" y="670" as="sourcePoint" />
+            <mxPoint x="1070" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-88" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-66" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="ENTER NEW PASSWORD" vertex="1">
+          <mxGeometry relative="1" x="0.1646" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-67" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.982;entryY=0.63;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="500" />
+              <mxPoint x="810" y="500" />
+              <mxPoint x="810" y="537.1" />
+            </Array>
+            <mxPoint x="1060" y="560" as="sourcePoint" />
+            <mxPoint x="860" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-89" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-67" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="PASSWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="-0.2324" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-68" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-4" style="endArrow=classic;html=1;rounded=0;exitX=0.927;exitY=0.759;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="560" />
+              <mxPoint x="820" y="520" />
+              <mxPoint x="1050" y="520" />
+            </Array>
+            <mxPoint x="670.0000000000002" y="557.8399999999999" as="sourcePoint" />
+            <mxPoint x="1050" y="557.84" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-90" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-68" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="OLD PASSOWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="0.3067" y="-2" as="geometry">
+            <mxPoint y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-69" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.845;entryY=0.878;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="540" />
+              <mxPoint x="830" y="540" />
+              <mxPoint x="830" y="579.26" />
+            </Array>
+            <mxPoint x="1040" y="560" as="sourcePoint" />
+            <mxPoint x="860" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-91" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-69" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="PASSWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="-0.3391" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-70" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-3" style="endArrow=classic;html=1;rounded=0;exitX=1.014;exitY=0.522;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="720" />
+            </Array>
+            <mxPoint x="840" y="680" as="sourcePoint" />
+            <mxPoint x="1040" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-92" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-70" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="REGISTERED EMAIL ADDRESS" vertex="1">
+          <mxGeometry relative="1" x="-0.1615" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-71" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=1.002;entryY=0.618;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1050" y="735.06" />
+            </Array>
+            <mxPoint x="1050" y="620" as="sourcePoint" />
+            <mxPoint x="890" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-93" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-71" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="EMAIL DETAILS" vertex="1">
+          <mxGeometry relative="1" x="0.197" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-72" edge="1" parent="1" source="n8-FQvSucYL-rSAbTC_H-3" style="endArrow=classic;html=1;rounded=0;exitX=0.973;exitY=0.712;exitDx=0;exitDy=0;exitPerimeter=0;jumpStyle=arc;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="750" />
+            </Array>
+            <mxPoint x="840" y="680" as="sourcePoint" />
+            <mxPoint x="1060" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-94" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="CONFIRM NEW PASSWORD" vertex="1">
+          <mxGeometry relative="1" x="-0.1985" y="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-73" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.91;entryY=0.806;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="n8-FQvSucYL-rSAbTC_H-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="767.02" />
+            </Array>
+            <mxPoint x="1070" y="620" as="sourcePoint" />
+            <mxPoint x="890" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsQaeCjCeAkZ5Oaca3uT-95" connectable="0" parent="GsQaeCjCeAkZ5Oaca3uT-73" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="PASSWORD DETAILS" vertex="1">
+          <mxGeometry relative="1" x="0.2386" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
