@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101812">
+  <title>Sign in | Boundary Academy</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <section class="login-brand">
+      <a class="brand" href="/login"><span class="brand-mark">B</span><span>BOUNDARY<span class="brand-light"> / ACADEMY</span></span></a>
+      <div class="login-copy">
+        <p class="eyebrow">THE NEXT GENERATION STARTS HERE</p>
+        <h1>Built for the<br><em>love of the game.</em></h1>
+        <p class="muted">One home for your players, coaches and every moment that moves the game forward.</p>
+      </div>
+      <div class="login-note"><span class="live-dot"></span> ACADEMY MANAGEMENT PORTAL</div>
+    </section>
+    <section class="login-form-wrap">
+      <form class="login-card" id="login-form">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h2>Sign in to your academy</h2>
+        <p class="muted">Use your administrator account to continue.</p>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="username" placeholder="you@academy.com" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+        <p class="form-error" id="login-error" role="alert"></p>
+        <button class="button button-primary button-wide" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        <p class="login-foot">Administrator access only</p>
+      </form>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='login.js') }}" defer></script>
+</body>
+</html>
